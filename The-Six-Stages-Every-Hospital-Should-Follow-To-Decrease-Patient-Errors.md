@@ -1,0 +1,17 @@
+There are many factors at hand in a hospital setting that can lead to deficiencies in patient care, from medical errors to <a href="http://pathosans.com/markets/healthcare/">hospital cleanliness</a>. However, the most sobering issue is that of the patient handoff. A 2012 Joint Commission report sheds light on the eye-opening statistics that 80 percent of grave medical issues are caused by improper patient handoffs. It’s clear that this is a widespread problem in medical facilities that can result in a serious implication for the patient.
+
+Although there are processes and work-related tools that are used in hospitals to help bridge the information gap, it’s hard to make them stick. Employees may not be 100 percent on board with new procedures. One hospital has made great strides to reduce errors made by their hospital teams. In 2012, Midland Memorial Hospital in Texas experimented with new training to ensure correct patient handoffs. Midland’s perioperative unit implemented a well-known strategy called TeamSTEPPS, which was not successful.
+
+The managers at Midland Memorial Hospital didn’t give up. They developed a method that included the various teams involved in handoff procedures to engage them in the learning process. The training included six stages to encourage effective communication between employees. The six stages are preparing, launching, adjusting, boosting, formalizing, and refreshing.
+
+In the preparation stage, management did a thorough analysis of daily operations. The data collected was used as a baseline to improved work quality. By thinking outside the box, the team leaders were able to implement useful tools for the employees. Posters were hung, and new employee badges were printed to help employees remember the handoff procedures.
+
+The launching stage included 1-hour training for employees involved in handoffs over the next two weeks. This was a way to promote understanding and ownership, and a chance for staff to ask questions. Additions were added such as <a href="http://www.superiortelegram.com/news/2446708-electrolyzed-water-replaces-cleaning-chemicals-superior-schools">hospital cleaning</a> checks as well as patient hunger checks. The error rate in handoffs was just 4 percent compared to 20 percent after the TeamSTEPPS program ended.
+
+The adjusting stage was another opportunity to make changes. Staff gave input on what was effective, and the data collection process was updated. Adjustments were made to bring in more staff, update checklists on badges, and cement commitment with the employees.
+
+In the next two weeks, they accelerated the boosting stage. By working closely with individual staff members, managers were able to support the learning process in real life work scenarios. The hospital trainers found that the technical details of the new handoff process were easy to remember, but they needed to coach staff to help make it stick.
+
+The final two stages, formalizing and refreshing, successfully concluded the training. By incorporating powerpoint presentations for new employees and updating training manuals and literature, they formalized the process. The refreshing stage was important because it kept staff from falling back into their old habits and was a vehicle for continuing education.
+
+The results of the six-stage training were compelling. Less than 10 percent of all handoffs had informational errors. Health facilities would do well to use Midland’s model to increase <a href="http://www.apta.org/PatientCare/">quality care</a> for their patients.
