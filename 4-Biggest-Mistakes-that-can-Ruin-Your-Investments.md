@@ -28,6 +28,7 @@ Rather, you should aim to diversify your holdings across a few different asset c
 
 Failing to Understand Your Investments
 
-It is extremely important that you understand what you are buying. Totally understanding how a company and its stock works has some great benefits. For example, can know what to expect out of a stock or a fund. If you enjoy technology and you know a lot about it, you’ll know if a company is saying good or bad. 
+It is extremely important that you understand what you are buying [LBLV Broker Review](https://www.financebrokerage.com/lblv-review/). Totally understanding how a company and its stock works has some great benefits. For example, can know what to expect out of a stock or a fund. If you enjoy technology and you know a lot about it, you’ll know if a company is saying good or bad. 
+
 Most of the time, the market reacts as a whole.  But if you totally understand a company, you may find that some market moves are irrational. 
 
