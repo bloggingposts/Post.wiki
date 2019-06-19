@@ -4,32 +4,19 @@ SQL Server is a popular database management system having its own strength such 
 
 **About Migration**
 
-SQL Server                MySQL
-BIT                       BOOLEAN or TINYINT(1)
-DATETIMEOFFSET	           TIMESTAMP
-IDENTITY                  AUTO_INCREMENT
-NTEXT, NATIONAL TEXT      TEXT CHARACTER SET UTF8
-SMALLDATETIME             DATETIME
-MONEY                     DECIMAL(19,4)
-SMALL MONEY               DECIMAL(10,4)
-UNIQUEIDENTIFIER          CHAR(38)
-SYSNAME                   CHAR(160)
-XML                       TEXT
-
-
 Migration of schema, data and indexes to MySQL is not a challenging task because MySQL supports data types, table designs, and index structures similar to MS SQL. However there are some details that require careful consideration. The table below specifies data types that are not equal in both DBMS: 
 
-SQL Server                MySQL
-BIT                       BOOLEAN or TINYINT(1)
-DATETIMEOFFSET	           TIMESTAMP
-IDENTITY                  AUTO_INCREMENT
-NTEXT, NATIONAL TEXT      TEXT CHARACTER SET UTF8
-SMALLDATETIME             DATETIME
-MONEY                     DECIMAL(19,4)
-SMALL MONEY               DECIMAL(10,4)
-UNIQUEIDENTIFIER          CHAR(38)
-SYSNAME                   CHAR(160)
-XML                       TEXT
+*** SQL Server                MySQL**
+*** BIT                       BOOLEAN or TINYINT(1)**
+*** DATETIMEOFFSET	           TIMESTAMP**
+*** IDENTITY                  AUTO_INCREMENT**
+*** NTEXT, NATIONAL TEXT      TEXT CHARACTER SET UTF8**
+*** SMALLDATETIME             DATETIME**
+*** MONEY                     DECIMAL(19,4)**
+*** SMALL MONEY               DECIMAL(10,4)**
+*** UNIQUEIDENTIFIER          CHAR(38)**
+*** SYSNAME                   CHAR(160)**
+*** XML                       TEXT**
 
 Also, SQL Server and MySQL support different set of embedded functions, so some of them must be replaced by equivalents in the destination DBMS during the migration. The table below explores such equivalents:
 
