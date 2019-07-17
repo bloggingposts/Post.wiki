@@ -1,0 +1,9 @@
+The primary objective of business owners to integrate social media into their digital marketing efforts is to direct their social media followers towards their official business sites. This in turn enhances the chances of converting them into their prospective customers. However, this is a common this trend among the business owners but it is very important that the social media platform is used strategically to gain the best results. For this you will need to have a fair bit of idea and understanding of the platform. You will also need to research on the needs of the market and your target audience.
+
+**Know the basics **
+
+In order to make sure that more and more people visit your website and come to know about your product or service, about your brand and business motive, you will first need to know the three basic things. These are the importance of social media in digital marketing, the best ways to use it and the strategies to follow from the content and engagement viewpoint. In addition to that you will need to a lot of competitor analysis. This will enable you to know what your competitors are up to, how they cater to the needs of the consumers and what strategies they follow. 
+
+**Plan for the future  **
+
+Taking cue from your competitors and social media experts like [Digital KnockOut](https://digitalknockout.com.au/) you should plan for the future and act accordingly. This will help you to create a better digital marketing strategy involving social media in it. You will need to consider several other things in order to make sure that you use the social media platforms to its best. These are posting your content on a regular basis and engaging with your fans more. This will optimize your efforts, create a positive impact and provide higher returns on your investment.
