@@ -1,0 +1,11 @@
+<span style="font-weight: 400;">Tai Lopez is an internet-famous entrepreneur, personal coach, and social media influencer. His TED Talk went viral in 2015. Why? Because in his speech, he mentioned that he reads and completes a new book every day. This mind-boggling fact attracted a lot of online knowledge seekers to his 67-steps program. The program is based on the scientific fact that it takes 66 days for a person to form a habit. Based on this fact, Tai Lopez's program promises to provide every user with the assistance needed to learn the necessary practices that entail a good and happy life.</span>
+
+<b>What the Program Focuses on </b>
+
+<span style="font-weight: 400;">The </span><a href="https://wifientrepreneur.com/review-of-tai-lopez-67-steps/"><span style="font-weight: 400;">Tai Lopez 67 steps</span></a><span style="font-weight: 400;"> program is focused on helping participants achieve the proverbial 'Good Life.' It consists of making positive changes to your healthcare routine, improving your wealth management skills, and ultimately having a good life. The 67 step program is Tai Lopez taking you through a day-to-day step by step personal growth journey. The goal of the program is to make the participant more aware of the changes he or she needs to make in their lives to see noticeable improvements over the 67 days. </span>
+
+<b>Is the Program Worth the Money?</b>
+
+<span style="font-weight: 400;">Although most online 'personal development' programs tend to be total nonsense, Tai Lopez does a decent job of instilling essential concepts of time and life management into this 67-day program. </span>
+
+<span style="font-weight: 400;">Although there are a lot of practical tools available online for anyone to take an attempt at being a </span><a href="https://wifientrepreneur.com/make-money-online/"><span style="font-weight: 400;">WiFi Entrepreneur</span></a><span style="font-weight: 400;">, the mental mindset that is needed to become a successful entrepreneur is what this program is all about.  For people who are genuinely interested in changing themselves, this program can be life-changing. With every passing day, the program becomes more exciting, and participants will feel naturally encouraged to build on what they have learned before. </span>
